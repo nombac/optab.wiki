@@ -3,39 +3,39 @@
 - As for molecular line lists, we recommend to start with HITRAN/HITEMP since Exomol database is gigantic.
 
 ---
+### `1016620_Supplementary_Data/`
+- This directory stores free-free Gaunt factor data by [van Hoof et al. (2014)](https://academic.oup.com/mnras/article/444/1/420/1016620).
+- Extract their [supplementary data](https://academic.oup.com/mnras/article/444/1/420/1016620#supplementary-data) in this directory.
 
-###  `1016620_Supplementary_Data/`
-  - This directory stores free-free Gaunt factor data by [van Hoof et al. (2014)](https://academic.oup.com/mnras/article/444/1/420/1016620).
-  - Extract their [supplementary data](https://academic.oup.com/mnras/article/444/1/420/1016620#supplementary-data) in this directory.
+### `Karzas_Latter_1961.tsv`
+- This file is "Table I" (bound-free Gaunt factors) in [Karzas and Latter (1961)](http://articles.adsabs.harvard.edu/pdf/1961ApJS....6..167K) (&copy; AAS. Reproduced with permission).
 
-- `Karzas_Latter_1961.tsv`
-  - This file is "Table I" (bound-free Gaunt factors) in [Karzas and Latter (1961)](http://articles.adsabs.harvard.edu/pdf/1961ApJS....6..167K) (&copy; AAS. Reproduced with permission).
+### `photo/`
+- This directory contains [Verner's photoionization cross sections data](https://www.pa.uky.edu/~verner/photo.html).
+- Copy all files in https://www.pa.uky.edu/~verner/dima/photo/ into this directory.
 
-- `photo/`
-  - This directory contains [Verner's photoionization cross sections data](https://www.pa.uky.edu/~verner/photo.html).
-  - Copy all files in https://www.pa.uky.edu/~verner/dima/photo/ into this directory.
+### `TOPbase/`
+- This directory is a workspace for [TOPbase: photoionization cross sections](http://cdsweb.u-strasbg.fr/topbase/xsections.html).
+1. Execute `get_topbase.sh` to retrieve the cross section data:
+   ```
+   % bash ../fetch/get_topbase.sh
+   ```
+2. Execute `convert_topbase_h5` to store the data in the specific HDF5 format for `Optab`:
+   ```
+   % ../src/convert_topbase_h5
+   ```
 
-- `TOPbase/`
-  - This directory is a workspace for [TOPbase: photoionization cross sections](http://cdsweb.u-strasbg.fr/topbase/xsections.html).
-    1. Execute `get_topbase.sh` to retrieve the cross section data:
-     ```
-     $ bash ../fetch/get_topbase.sh
-     ```
-    2. Execute `convert_topbase_h5` to store the data in the specific HDF5 format for `Optab`:
-     ```
-     $ ../src/convert_topbase_h5
-     ```
-- `NIST/`
-  - This directory is a workspace for NIST [Atomic Weights and Isotopic Compositions with Relative Atomic Masses](https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses) and [Atomic Spectra Database Levels](https://physics.nist.gov/PhysRefData/ASD/levels_form.html).
-    1. Execte `get_nist_atomic.sh` and `get_nist_levels.sh` to retrieve the data, respectively:
-    ```
-    $ bash ../fetch/get_nist_atomic.sh
-    $ bash ../fetch/get_nist_levels.sh
-    ```
-    2. Execute `convert_nist_h5` to store the data in the specifice HDF5 format for `Optab`:
-    ```
-    $ ../src/convert_nist_h5
-    ```
+### `NIST/`
+- This directory is a workspace for NIST [Atomic Weights and Isotopic Compositions with Relative Atomic Masses](https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses) and [Atomic Spectra Database Levels](https://physics.nist.gov/PhysRefData/ASD/levels_form.html).
+1. Execte `get_nist_atomic.sh` and `get_nist_levels.sh` to retrieve the data, respectively:
+   ```
+   % bash ../fetch/get_nist_atomic.sh
+   % bash ../fetch/get_nist_levels.sh
+   ```
+2. Execute `convert_nist_h5` to store the data in the specifice HDF5 format for `Optab`:
+   ```
+   % ../src/convert_nist_h5
+   ```
 
 ### `HITRAN/`
 - This directory is a workspace for [HITRAN](https://hitran.org/) molecular linelists.
