@@ -1,8 +1,6 @@
-The directory `database` stores opacity databases used in Optab.
-
-> **Notes**
-> - Keep the directory structure as is because `Optab` programs use the relative paths.
-> - As for molecular line lists, we recommend to start with HITRAN/HITEMP since Exomol database is gigantic.
+**Notes**
+- Keep the directory structure as is because `Optab` programs use the relative paths.
+- As for molecular line lists, we recommend to start with HITRAN/HITEMP since Exomol database is gigantic.
 
 ---
 
