@@ -1,3 +1,4 @@
+### Overview
 The following three softwares are required to build Obtab:
 - Fortran90
 - MPI
@@ -9,6 +10,8 @@ Currently the following combinations of Fortran90 and MPI are confirmed to build
 |:---|:---|:---|
 |[Open MPI](https://www.open-mpi.org/) (4.1.2)| :heavy_check_mark: macOS 10.15<br> :heavy_check_mark: linux  |:heavy_check_mark: linux  |
 |[MPICH](https://www.mpich.org/) (3.4.3)  |:heavy_check_mark: macOS 10.15   |  |
+
+---
 
 ### Fortran90
 - gcc-11.2.0 (on macOS)
