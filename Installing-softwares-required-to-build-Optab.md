@@ -13,7 +13,7 @@ Currently the following combinations of Fortran90 and MPI are confirmed to build
 
 ---
 
-### Fortran90
+### Build instructions
 - gcc-11.2.0 (on macOS)
 ```
 $ cd gcc-11.2.0
@@ -25,7 +25,6 @@ $ make
 $ make install
 ```
 
-### MPI
 - mpich-3.4.3 (+gfortran)
 ```
 $ cd mpich-3.4.3
@@ -41,7 +40,7 @@ $ make
 $ make install
 ```
 
-### HDF5
+- hdf5-1.12.1
 ```
 $ cd hdf5-1.12.1
 $ ./configure --enable-fortran --enable-parallel CC=mpicc CXX=mpicxx FC=mpif90
