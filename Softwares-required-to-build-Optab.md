@@ -6,9 +6,9 @@ The following three softwares are required to build Obtab:
 
 Note that HDF5 depends on MPI, and MPI depends on Fortron90. So, install Fortran90 first, then MPI, and lastly HDF5. 
 Currently the following combinations of software versions are confirmed to build Optab:
-- macOS 10.15 (intel), gfortran-11.2.0, openmpi-4.1.1, hdf5-1.12.1
-- macOS 11.6 (M1), gfortran-12.0.0, openmpi-4.1.2, hdf5-1.12.1
-- macOS 12.1 (intel), gfortran-12.0.0, openmpi-4.1.2, hdf5-1.12.1
+- macOS 10.15 (Intel), gfortran-11.2.0, openmpi-4.1.1, hdf5-1.12.1
+- macOS 11.6 (Apple Silicon), gfortran-12.0.0, openmpi-4.1.2, hdf5-1.12.1
+- macOS 12.1 (Intel), gfortran-12.0.0, openmpi-4.1.2, hdf5-1.12.1
 
 ---
 
