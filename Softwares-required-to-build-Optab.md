@@ -17,7 +17,7 @@ Currently the following combinations of software versions are confirmed to build
 ### Build instructions for the requisites
 - gcc-12.0.0 (macOS)
 ```
-$ cd gcc-11.2.0
+$ cd gcc
 $ ./contrib/download_prerequisites
 $ mkdir build
 $ cd build
