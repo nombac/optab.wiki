@@ -15,7 +15,7 @@ Currently the following combinations of software versions are confirmed to build
 
 ---
 
-### Build instructions for the requisites
+### Requisites build notes
 - gcc-12.0.0 (macOS)
 ```
 $ cd gcc
