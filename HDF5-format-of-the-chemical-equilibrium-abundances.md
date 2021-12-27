@@ -1,0 +1,32 @@
+* `eos.h5`
+  * `n_layer` (no. of dim = 1, dim. size = 1, data type = 32bit integer): number of layers
+  * `n_species` (no. of dim = 1, dim. size = 1, data type = 32bit integer): number of species = 11000
+  * `species` (no. of dim = 1, dim. size = 11000, data type = String, length = 16, padding = H5T_STR_SPACEPAD, cset = H5T_CSET_ASCII): species symbols
+  * `temp` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): temperatures of layers
+  * `pres` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): pressures of layers
+  * `rho` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): mass densities of layers
+  * `ndens` (no. of dim = 2, dim. size = `n_layer` x `n_species`, data type = 64-bit floating-point): number densities of species and layers
+
+The HDF5 file is created by the following piece of code. Here, `jmax` is the number of layers and `NUMBER_SPECIES_ARRAY = 11000` is the array dimension of the species. 
+```
+  dim1 = [1]
+  CALL h5LTmake_dataset_f(file_id, 'n_layer', 1, dim1, H5T_STD_I32LE, jmax, error)
+  CALL h5LTmake_dataset_f(file_id, 'n_species', 1, dim1, H5T_STD_I32LE, NUMBER_SPECIES_ARRAY, error)
+  dim1 = [jmax]
+  CALL h5LTmake_dataset_f(file_id, 'temp', 1, dim1, H5T_IEEE_F64LE, temp, error)
+  CALL h5LTmake_dataset_f(file_id, 'pres', 1, dim1, H5T_IEEE_F64LE, pres, error)
+  CALL h5LTmake_dataset_f(file_id, 'rho' , 1, dim1, H5T_IEEE_F64LE, rho , error)
+  dim2 = [NUMBER_SPECIES_ARRAY,jmax]
+  CALL h5LTmake_dataset_f(file_id, 'ndens', 2, dim2, H5T_IEEE_F64LE, n, error)
+
+  dim1 = [NUMBER_SPECIES_ARRAY]
+  CALL H5Tcopy_f(H5T_FORTRAN_S1, filetype, error)
+  CALL H5Tset_size_f(filetype, sdim, error)
+  CALL h5screate_simple_f(1, dim1, space_id, error)
+  CALL h5dcreate_f(file_id, 'species', filetype, space_id, data_id, error)
+  f_ptr = C_LOC(term(1)(1:1))
+  CALL H5Dwrite_f(data_id, filetype, f_ptr, error);
+  CALL h5Dclose_f(data_id, error)
+  CALL h5Sclose_f(space_id, error)
+  CALL H5Tclose_f(filetype, error)
+```
