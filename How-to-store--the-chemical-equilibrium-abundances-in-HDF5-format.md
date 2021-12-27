@@ -1,14 +1,14 @@
 The HDF5 file of the chemical equilibrium abundances has the following structure:
 * `eos.h5`
   * `n_layer` (no. of dim = 1, dim. size = 1, data type = 32bit integer): number of layers
-  * `n_species` (no. of dim = 1, dim. size = 1, data type = 32bit integer): number of species = 11000
+  * `n_species` (no. of dim = 1, dim. size = 1, data type = 32bit integer): dimension number of the species species = 11000
   * `species` (no. of dim = 1, dim. size = 11000, data type = String, length = 16, padding = H5T_STR_SPACEPAD, cset = H5T_CSET_ASCII): species symbols
   * `temp` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): temperature
   * `pres` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): pressure
   * `rho` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): mass density
   * `ndens` (no. of dim = 2, dim. size = `n_layer` x `n_species`, data type = 64-bit floating-point): number density of species
 
-The above file is created by the following piece of Fortran code. Here, `jmax` is the number of layers and `NUMBER_SPECIES_ARRAY = 11000` is the array dimension of the species. 
+The above file is created by the following piece of Fortran code. Here, `jmax` is the number of layers and `NUMBER_SPECIES_ARRAY = 11000` is the dimension of the species array.
 ```
   dim1 = [1]
   CALL h5LTmake_dataset_f(file_id, 'n_layer', 1, dim1, H5T_STD_I32LE, jmax, error)
