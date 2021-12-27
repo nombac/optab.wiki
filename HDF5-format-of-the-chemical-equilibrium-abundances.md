@@ -2,10 +2,10 @@
   * `n_layer` (no. of dim = 1, dim. size = 1, data type = 32bit integer): number of layers
   * `n_species` (no. of dim = 1, dim. size = 1, data type = 32bit integer): number of species = 11000
   * `species` (no. of dim = 1, dim. size = 11000, data type = String, length = 16, padding = H5T_STR_SPACEPAD, cset = H5T_CSET_ASCII): species symbols
-  * `temp` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): temperatures of layers
-  * `pres` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): pressures of layers
-  * `rho` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): mass densities of layers
-  * `ndens` (no. of dim = 2, dim. size = `n_layer` x `n_species`, data type = 64-bit floating-point): number densities of species and layers
+  * `temp` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): temperature
+  * `pres` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): pressure
+  * `rho` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): mass density
+  * `ndens` (no. of dim = 2, dim. size = `n_layer` x `n_species`, data type = 64-bit floating-point): number density of species
 
 The HDF5 file is created by the following piece of code. Here, `jmax` is the number of layers and `NUMBER_SPECIES_ARRAY = 11000` is the array dimension of the species. 
 ```
