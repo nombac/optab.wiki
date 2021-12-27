@@ -1,4 +1,4 @@
-The HDF5 file of the chemical equilibrium abundances has the following structure:
+The HDF5 file of the chemical equilibrium abundances should have the following structure:
 * `eos.h5`
   * `n_layer` (no. of dim = 1, dim. size = 1, data type = 32bit integer): number of layers
   * `n_species` (no. of dim = 1, dim. size = 1, data type = 32bit integer): dimension of the species array = 11000
@@ -8,7 +8,7 @@ The HDF5 file of the chemical equilibrium abundances has the following structure
   * `rho` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): mass density
   * `ndens` (no. of dim = 2, dim. size = `n_layer` x `n_species`, data type = 64-bit floating-point): number density of species
 
-The above file is created by the following piece of Fortran90 code with HDF5 library (see for example, [convert_FastChem.F90](https://github.com/nombac/optab/blob/main/eos/src/convert_FastChem.F90). Here, `jmax` is the number of layers and `NUMBER_SPECIES_ARRAY = 11000` is the dimension of the species array.
+The above file can be created by the following piece of Fortran90 code with HDF5 library (see for example, [convert_FastChem.F90](https://github.com/nombac/optab/blob/main/eos/src/convert_FastChem.F90). Here, `jmax` is the number of layers and `NUMBER_SPECIES_ARRAY = 11000` is the dimension of the species array.
 ```
   dim1 = [1]
   CALL h5LTmake_dataset_f(file_id, 'n_layer', 1, dim1, H5T_STD_I32LE, jmax, error)
