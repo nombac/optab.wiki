@@ -8,7 +8,7 @@ The HDF5 file of the chemical equilibrium abundances has the following structure
   * `rho` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): mass density
   * `ndens` (no. of dim = 2, dim. size = `n_layer` x `n_species`, data type = 64-bit floating-point): number density of species
 
-The above file is created by the following piece of Fortran code. Here, `jmax` is the number of layers and `NUMBER_SPECIES_ARRAY = 11000` is the dimension of the species array.
+The above file is created by the following piece of HDF5-Fortran90 code. Here, `jmax` is the number of layers and `NUMBER_SPECIES_ARRAY = 11000` is the dimension of the species array.
 ```
   dim1 = [1]
   CALL h5LTmake_dataset_f(file_id, 'n_layer', 1, dim1, H5T_STD_I32LE, jmax, error)
