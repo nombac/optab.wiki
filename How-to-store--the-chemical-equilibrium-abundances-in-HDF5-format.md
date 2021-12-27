@@ -1,3 +1,4 @@
+The HDF5 file for the chemical equilibrium abundances has the following structure:
 * `eos.h5`
   * `n_layer` (no. of dim = 1, dim. size = 1, data type = 32bit integer): number of layers
   * `n_species` (no. of dim = 1, dim. size = 1, data type = 32bit integer): number of species = 11000
