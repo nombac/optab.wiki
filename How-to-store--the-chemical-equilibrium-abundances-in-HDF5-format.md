@@ -1,7 +1,7 @@
 The HDF5 file of the chemical equilibrium abundances has the following structure:
 * `eos.h5`
   * `n_layer` (no. of dim = 1, dim. size = 1, data type = 32bit integer): number of layers
-  * `n_species` (no. of dim = 1, dim. size = 1, data type = 32bit integer): dimension number of the species species = 11000
+  * `n_species` (no. of dim = 1, dim. size = 1, data type = 32bit integer): dimension of the species array = 11000
   * `species` (no. of dim = 1, dim. size = 11000, data type = String, length = 16, padding = H5T_STR_SPACEPAD, cset = H5T_CSET_ASCII): species symbols
   * `temp` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): temperature
   * `pres` (no. of dim = 1, dim. size = `n_layer`, data type = 64-bit floating-point): pressure
