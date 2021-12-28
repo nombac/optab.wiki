@@ -8,7 +8,7 @@ Note that HDF5 depends on MPI, and MPI depends on Fortron90. So, install Fortran
 Currently the following combinations of software versions are confirmed to build Optab:
 - macOS 10.15 (Intel), gfortran-11.2.0, openmpi-4.1.1, hdf5-1.12.1
 - macOS 10.15 (Intel), gfortran-11.2.0, mpich-3.4.3, hdf5-1.12.1
-- macOS 11.6 (Apple Silicon), gfortran-darwin-arm64 (12.0.0), openmpi-4.1.2, hdf5-1.12.1
+- macOS 11.6, 12.1 (Apple Silicon), gfortran-darwin-arm64 (12.0.0), openmpi-4.1.2, hdf5-1.12.1
 - macOS 12.1 (Intel), gfortran-12.0.0, openmpi-4.1.2, hdf5-1.12.1
 - RedHat 7.3, Intel Fortran (19.1.3.304), openmpi-4.1.2, hdf5-1.12.1
 - CentOS 7.8, gfortran-11.2.0, openmpi-4.1.2, hdf5-1.12.1
@@ -16,7 +16,7 @@ Currently the following combinations of software versions are confirmed to build
 ---
 
 ### Requisites build notes
-- gcc-12.0.0 (macOS)
+- gcc-12.0.0 (macOS 12.1; [Intel](https://gcc.gnu.org/git.html), [Apple Silicon](https://github.com/iains/gcc-darwin-arm64))
 ```
 $ cd gcc
 $ ./contrib/download_prerequisites
