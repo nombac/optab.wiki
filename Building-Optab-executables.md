@@ -1,15 +1,16 @@
 ### Requirements:
-- [GNU Fortran](https://gcc.gnu.org/)
-- [Open MPI](https://www.open-mpi.org/)
+- Fortran90: [GNU Fortran](https://gcc.gnu.org/) or Intel Fortran
+- MPI: [Open MPI](https://www.open-mpi.org/) or [MPICH](https://www.mpich.org/)
 - [HDF5](https://www.hdfgroup.org/solutions/hdf5/)
 
 You need to have the above softwares (or their equivalents) installed on your system. Note that HDF5 depends on MPI, and MPI depends on Fortron90. So, install Fortran90 first, then MPI, and lastly HDF5. Currently the following combinations of software versions are confirmed to build Optab:
-- macOS 10.15 (Intel), gfortran-11.2.0, openmpi-4.1.1, hdf5-1.12.1
-- macOS 10.15 (Intel), gfortran-11.2.0, mpich-3.4.3, hdf5-1.12.1
-- macOS 11.6, 12.1 (Apple Silicon), MacPorts `hdf5 +gfortran+openmpi`
-- macOS 12.1 (Intel), gfortran-12.0.0, openmpi-4.1.2, hdf5-1.12.1
-- RedHat 7.3, Intel Fortran (19.1.3.304), openmpi-4.1.2, hdf5-1.12.1
-- CentOS 7.8, gfortran-11.2.0, openmpi-4.1.2, hdf5-1.12.1
+  - macOS 10.15 (Intel), gfortran-11.2.0, openmpi-4.1.1 or mpich-3.4.3, hdf5-1.12.1
+  - macOS 11.6, 12.1 (Apple Silicon), MacPorts `hdf5 +gfortran+openmpi`
+  - macOS 12.1 (Intel), gfortran-12.0.0, openmpi-4.1.2, hdf5-1.12.1
+  - RedHat 7.3, Intel Fortran (19.1.3.304), openmpi-4.1.2, hdf5-1.12.1
+  - CentOS 7.8, gfortran-11.2.0, openmpi-4.1.2, hdf5-1.12.1
+
+---
 
 ### Source directories:
 - `src/`: source codes of `optab`
