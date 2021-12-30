@@ -1,4 +1,4 @@
-1. Build the opacity source database. See [`database/README.md`](database/README.md) for insturction. 
+1. Build the opacity source database. See [https://github.com/nombac/optab/wiki/Building-Optab-executables](https://github.com/nombac/optab/wiki/Building-Optab-executables) for instruction. 
 2. Prepare a chemical abundance table that consists of sets of *P* (pressure), *T* (temperature), and *N<sub>i</sub>* (number density of species *i*) like below, and convert it to a specific HDF5 file to be read by `Optab`.
 
    | P [bar] | T[K] | N<sub>H </sub> [cm<sup>-3</sup>] | N<sub>e</sub> [cm<sup>-3</sup>] | ...  |
