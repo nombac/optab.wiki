@@ -23,7 +23,7 @@ The above file can be created by the following piece of Fortran90 code with HDF5
 ```
 
 # Indices for species in the number density array, `ndens`
-The assignment of indices is too generous, which will be improved in the near future.
+The current assignment of indices is too generous, which will be improved in the near future.
 | index | species   |
 | ----- | --------- |
 | 1     | total     |
