@@ -22,7 +22,7 @@ The above file can be created by the following piece of Fortran90 code with HDF5
   CALL h5LTmake_dataset_f(file_id, 'ndens', 2, dim2, H5T_IEEE_F64LE, n, error)
 ```
 
-# Indices of species for the array `ndens`
+# Indices for species in the array `ndens`
 | index | species   |
 | ----- | --------- |
 | 1     | total     |
