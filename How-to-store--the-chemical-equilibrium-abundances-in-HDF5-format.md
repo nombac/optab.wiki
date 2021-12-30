@@ -22,7 +22,8 @@ The above file can be created by the following piece of Fortran90 code with HDF5
   CALL h5LTmake_dataset_f(file_id, 'ndens', 2, dim2, H5T_IEEE_F64LE, n, error)
 ```
 
-# Indices for species in the array `ndens`
+# Indices for species in the number density array, `ndens`
+The assignment of indices for atoms (from `100` to `9999`) is rather generous, which will be improved in the next version. 
 | index | species   |
 | ----- | --------- |
 | 1     | total     |
@@ -139,4 +140,3 @@ The above file can be created by the following piece of Fortran90 code with HDF5
 | 10099 | H2+       |
 | 10100 | HeH+      |
 | 10101 | H3+       |
-
