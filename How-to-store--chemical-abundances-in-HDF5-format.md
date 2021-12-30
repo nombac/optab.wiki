@@ -1,4 +1,4 @@
-### Overview
+## Overview
 
 The HDF5 file of the chemical equilibrium abundances should have the following structure:
 * `eos.h5`
@@ -22,7 +22,7 @@ The above file can be created by the following piece of Fortran90 code with HDF5
   CALL h5LTmake_dataset_f(file_id, 'ndens', 2, dim2, H5T_IEEE_F64LE, n, error)
 ```
 
-### Indices for species in the number density array, `ndens`
+## Indices for species in the number density array, `ndens`
 The current assignment of indices is too generous, which will be improved in the near future.
 | index | species   |
 | ----- | --------- |
