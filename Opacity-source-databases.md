@@ -3,6 +3,7 @@
 - As for molecular line lists, we recommend to start with HITRAN/HITEMP since Exomol database is gigantic.
 
 ---
+# Directory structure
 - `1016620_Supplementary_Data/`
   - This directory stores free-free Gaunt factor data by [van Hoof et al. (2014)](https://academic.oup.com/mnras/article/444/1/420/1016620).
   - Extract their [supplementary data](https://academic.oup.com/mnras/article/444/1/420/1016620#supplementary-data) in this directory.
