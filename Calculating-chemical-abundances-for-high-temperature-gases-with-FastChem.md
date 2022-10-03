@@ -1,0 +1,1 @@
+1. Download FastChem source and switch to *ln-interpolate-dev* branch.
