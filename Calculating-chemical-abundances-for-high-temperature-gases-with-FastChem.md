@@ -1,20 +1,23 @@
 1. Build `FastChem`
-    1. `% cd $OPTAB/work/FastChem/`
+    1. `% cd <some_working_dir>`
     1. `% git clone https://github.com/exoclime/FastChem.git`
+    1. `% cd FastChem/`
     1. `% git checkout lnk-interpolate-devel`
     1. Comment out the following line 37 in `fastchem_src/check.cpp`:\
     `if (this->number_density < min_limit) this->number_density = min_limit;`
     1. `% mkdir build`
     1. `% cd build/`
     1. `% cmake .. && make`
+    1. `% cd ../`
 1. Generate an initial configuration file for `FastChem`
-    1. `% cd $OPTAB/work/FastChem/input/`
+    1. `% cd input/`
+    1. `% rsync -avu $OPTAB/work/FastChem-lnk_interpolate_dev/input/ .`
     1. `% make prep_FastChem`
     1. Edit `prep_FastChem.dat`
         1. label
         1. temperature grid
         1. pressure grid
     1. `% ./prep_FastChem`
+    1. `% cd ../`
 1. Run `FastChem`
-    1. `% cd $OPTAB/work/FastChem/`
     1. `% ./fastchem input/init.config_<label>`
