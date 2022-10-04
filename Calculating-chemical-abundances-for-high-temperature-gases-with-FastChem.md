@@ -13,10 +13,11 @@
     1. `% cd input/`
     1. `% rsync -avu $OPTAB/work/FastChem-lnk_interpolate_dev/input/ .`
     1. `% make prep_FastChem`
-    1. Edit `prep_FastChem.dat`
+    1. Review `prep_FastChem.dat`
         1. label
         1. temperature grid
         1. pressure grid
+    1. `% mkdir output/`
     1. `% ./prep_FastChem`
     1. `% cd ../`
 1. Run `FastChem`
