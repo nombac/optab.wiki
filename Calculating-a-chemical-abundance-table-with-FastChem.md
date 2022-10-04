@@ -1,4 +1,4 @@
-Here, by adopting the branch `lnk_interpolate_dev`, you run `FastChem` with tabulated lnK files, not with fitting functions of lnK. The lnK files for molecules are made from the original fitting functions while those for atomic ions are made from the energy level data used in `Optab`.
+Here, by adopting the branch `lnk_interpolate_dev`, you run `FastChem` with tabulated lnK files, not with fitting functions of lnK. A program named `prep_FastChem` makes lnK files for molecules from the original fitting functions while those for atomic ions from the energy level data used in `Optab`.
 
 **WARNING:** For some atomic ions at high temperatures, the values of lnK may be inaccurate (underestimated) because they are computed from the NIST energy level data, which is not complete for higher levels.
 
