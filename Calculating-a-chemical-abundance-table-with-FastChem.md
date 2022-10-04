@@ -13,7 +13,7 @@ Here, by adopting the branch `lnk_interpolate_dev`, you run `FastChem` with tabu
     1. `% cd build/`
     1. `% cmake .. && make`
     1. `% cd ../`
-1. Generate an initial configuration file for `FastChem`
+1. Generate an initial configuration file (and its associated files) for `FastChem`
     1. `% cd input/`
     1. `% rsync -avu $OPTAB/work/FastChem-lnk_interpolate_dev/input/ .`
     1. `% make prep_FastChem`
