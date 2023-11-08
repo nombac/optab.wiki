@@ -21,8 +21,8 @@ Here, by adopting the branch `lnk_interpolate_dev`, you run `FastChem` with tabu
         1. label
         1. temperature grid
         1. pressure grid
-    1. `% mkdir output/`
     1. `% ./prep_FastChem`
     1. `% cd ../`
 1. Run `FastChem`
+    1. `% mkdir output/`
     1. `% ./fastchem input/init.config_<label>`
