@@ -6,7 +6,7 @@ Here, by adopting the branch `lnk_interpolate_dev`, you run `FastChem` with tabu
     1. `% cd <some_working_dir>`
     1. `% git clone https://github.com/exoclime/FastChem.git`
     1. `% cd FastChem/`
-    1. `% git checkout lnk-interpolate-devel`
+    1. `% git checkout lnk_interpolate_dev`
     1. Comment out the following line 37 in `fastchem_src/check.cpp`:\
     `if (this->number_density < min_limit) this->number_density = min_limit;`
     1. `% mkdir build`
